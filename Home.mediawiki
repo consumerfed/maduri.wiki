@@ -1,0 +1,9 @@
+Welcome to the maduri wiki!
+
+
+There are many online English to Malayalam translators available on the internet. If you are searching for a full java source code to convert English to Malayalam then please don't go through this post, this is only an idea of how to start working on an English to Malayalam language convertor. The code here is not complete code. Copy the code paste it in your eclipse/Net bean ide and run it.
+
+     You can download the English to Malayalam converter jar application from the link given below.
+Please provide your feedback, you can comment on any post in this blog. Genuine comments will be appreciated !!! 
+
+[read more](https://javabelazy.blogspot.com/2014/08/develop-regional-language-translator-in.html)
